@@ -1,0 +1,50 @@
+
+CCDV-F -> 
+
+AI Solutions: 
+    1. Gen AI Application -> Chatgpt, Claude.ai
+    2. Agents -> Figma, Playwright -> 
+    3. Agentic AI Applications -> 
+        Claude Code
+        Claude cowork
+
+Build Custom AI application -> 
+    1. AI ML Gen AI DL LLM [DE, AI Engg]
+    2. Python, Typescript 
+    3. Frameworks: [Claude -> AnthropicSDK, ClaudeAgetSDK] 
+    4. Claude Subscriptions [Vibe codeing, Consuming LLM models ]
+
+
+Roles: 
+    Application developer: [vibe coding]
+    AI Application developer: [AI Solutions]
+    QA: [vibe coding, ]
+    QA AI Solutions: Evaluation of AI Features.
+
+
+AI ML: 
+    Chatgpt: C [UI] -> S [LLM] [Stateless service] [ephemaral] request -> server -> response -> forget
+    Client -> AI Solution [Interface, authenticate, memory] 
+
+
+Learning: 
+    1. Experience -> UnSupervised learning -> self- learn -> semi self learning , reinforcement learning [simulator], rhfl -> Shortets path -> two point -> 
+        Deep learning -> 
+    2. Acadimics -> Supervised learning 
+
+OCR -> image processing -> SLM
+
+1000 images docs -> Data scientist 
+    english, gramar, domain, images, tables -> foundation model -> trained 1000 docs model
+
+
+Hallucination -> SLM 
+    1. Financial domain
+
+     where is the bank? find in financial domain
+        Ans 1: next to the river 
+            2: blood bank is in next lane
+            3: sbi bank is in this road
+
+1. prompt engg ->
+2. specific models for the Business Use Case
