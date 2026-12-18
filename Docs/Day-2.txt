@@ -1,0 +1,29 @@
+
+1. setup the vm 
+
+    Python -> SDK Claude -> interpreter -> line by line execute
+
+        1. Note book -> Juypter -> documentation and code side by side -> ipynb
+
+2. work with MessagesAPI 
+
+    ipynb -> client             -> server [llm] platform.claude.com -> api-key
+    pip install anthropic
+
+    client = anthropic.client(api-key)
+
+    client.messages.create(
+        model= "claude-haiku-5-5"
+        max_tokens = 1000
+        messeages= [
+            {"role": "user", "content": "hi my name vijay"}
+        ]
+    ) -> llm
+
+
+3. Request Configurations and options
+
+
+GenAI Application -> 
+    1. chat with pdf. -> upload a pdf and ask question about the pdf content.
+    2. support ticket managemnt -> 
