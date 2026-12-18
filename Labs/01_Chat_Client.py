@@ -6,8 +6,9 @@ from anthropic import Anthropic
 client = Anthropic()
 model = "claude-haiku-5-5"
 
-SYSTEM = "You are a concise technical assistant."   # TODO 4: experiment with this
+SYSTEM = "You are a concise technical assistant. should answer only in 2 sentences"   # TODO 4: experiment with this
 
+# chat bot -> only last 10 convesation is stored
 messages = []
 
 def add_user_message(messages, text):
@@ -35,3 +36,6 @@ while True:
     reply = stream_reply(messages)
     print(f"Claude: {reply}", end="")
     add_assistant_message(messages, reply)      # keep the history in sync
+    print(f"\n total tokens {client.messages.count_tokens(model=model, messages=messages)}")
+
+# Compaction -> messages -> sumarrization -> 1m -> 200k tokens -> 
