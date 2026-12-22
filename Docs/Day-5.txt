@@ -1,0 +1,15 @@
+1. Tools
+2. MCP
+3. Ageents and Agentic AI
+
+Tools: 
+
+Prompt: write 10 lines of poem on sky and create a pdf of it 
+
+client                          server [llm] [builtin tools at server] [Code executer]
+                                write a poem of 10
+                                write a program using python with pypdf for creating a pdf
+                                [Code executer] -> create a pdf 
+                                download the pdf
+
+create a pdf tool

@@ -14,9 +14,6 @@
         output indicator: answer in one word, 2 sentances, as json , xml, image, pdf
 
 
-5. RAG -> Context Management -> 
-
-
 create tabel emaployees{
     name varchar2(200),
     id int,

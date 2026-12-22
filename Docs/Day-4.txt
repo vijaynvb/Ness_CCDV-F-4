@@ -1,0 +1,81 @@
+
+Context management:
+
+1. RAG -> static -> non real time ->
+2. Tools -> dynamic -> real time data -> 
+3. MCP
+
+Recap: 
+    Client [vector db]   -> context engg  -> [Limit 1m tokens]     Server [stateless, halluciantion] 
+
+Scenario 1: 
+    Chat with PDF -> University Specific -> [Sylabus of the universites ] -> courses, sem, subjects
+        
+        1: prompt -> which is the toughest subject in 2nd sem computer science -> NLP semantic
+
+Chunks [.7 and above, how many chunks]
+statement1: apple is red -> [.3,.4,.2] -> similarity search -> [.3,.4,.2] X [.7,.4,.2] = 0[not same] - .75 - 1 [exactly same]
+statement2: blood is red -> [.7,.4,.2]
+statement3: sky is blue -> [.8,.2,.6]
+
+Prompt: 
+    <context>
+        retrived chunks , apple is red, blood is red
+    </context>
+    how to get red color? [.8,.4,.2]
+
+
+Keyword search -> Vector DB -> Vector + Data[keyword] 
+
+BM25-> Best match 25 -> 
+
+
+1. Data source 
+2. spliting technique [data type and buc]
+3. embeding -> text -> model -> vector -> 
+    claude -> vendors[Mongodb -> vector db -> voyage.ai(embending model)]
+    aws -> postgres vectordb -> bedrock embeding models
+    olamma-> open source 
+4. application -> take the user prompt -> vector array -> search on the db -> similar records will be identified -> 
+5. augment 
+6. generation
+
+
+Tools -> Real time data 
+
+Client tool
+
+@Tool({
+    name: get-wather,
+    description: get realtime weather of a given city,
+    input_schema:{
+        name: city,
+        datatype: string,
+    }
+})
+get-wather(city){
+    logic to get the real time data
+    return value
+}
+
+prompt: get weather of bangalore
+                                                        ollama -> llm -> tool calling feature at server end 
+                                                        Claude -> llm tools 
+    Client [tool[SDK]]              ->                 Server [llm] [tool [web fetch, web search, code execute, toolsearch]] 
+    private [api keys]                                  publicly accessable [goole search, ]
+
+
+RAG -> e-commerce -> bangalore airport -> store details will be retrieved
+    context engg 
+
+SDK: 5.0 and above doesnt allow configuring this values 
+
+Output_Config= [type : adaptive, effort: high,low,midium, xhigh, max]
+
+LLM -> 
+Temperature -  0 [more creativity] - 1 [discrite]
+top k -
+top p -
+
+0 - Blog Post, thesis -> 
+1 - data extraction 
