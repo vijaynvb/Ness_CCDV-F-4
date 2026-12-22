@@ -6,7 +6,7 @@ Tools:
 
 Prompt: write 10 lines of poem on sky and create a pdf of it 
 
-client                          server [llm] [builtin tools at server] [Code executer]
+client                          server [llm] [builtin tools at server] [Code executer] [tool_search]
                                 write a poem of 10
                                 write a program using python with pypdf for creating a pdf
                                 [Code executer] -> create a pdf 
