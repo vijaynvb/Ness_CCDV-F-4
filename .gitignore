@@ -1,3 +1,4 @@
 Labs/.env
 .env
 Labs/.venv
+Labs/07_Chat_with_PDF/__pycache__/*.*
