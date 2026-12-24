@@ -3,4 +3,32 @@
 1. Sample Application [Chat with PDF - RAG - Example]
 2. Agents 
 3. Agentic AI
-4. Claude Code as a Agentic AI Application
+4. Claude Code as a Agentic AI Application 
+
+No Code Approach -> Configure [RAG, Tools, Messages, ]
+
+1. Agent -> complete a task -> SRP
+    1. preapre a JD 
+    2. post your jd in any portal [internal, exteranl]
+    3. accpet the profiles and shortlist
+
+    Agent [LLM, Prompt, Tools, RAG, Memory, MCP] 
+
+ClaudeAgentSDK -> Agent [subagents], Orcastrate a Agent
+
+Claude Agent -> by default uses a pattern caled as React Pattern 
+
+
+1. Agentic AI:  to achive a goal [hire a senior java fullstack resource]
+    1. preapre a JD 
+    2. post your jd in any portal [internal, exteranl]
+    3. accpet the profiles and shortlist
+    ....
+    10. make him avalaiabl for a project
+
+
+query(
+    tools=[Agent], this tell you your an agenntic ai application 
+    messages =[]
+    agents= [jdagent(tools, prompt, resource, isolation, messages -> result message), linkeinagent, profilematcheragent]
+)
